@@ -27,3 +27,11 @@ Built with **React**, **Tailwind CSS**, and **Framer Motion**, this project demo
 
 ## 📂 Project Structure
 
+src/
+├── components/
+│ ├── Navbar.jsx
+│ └── Hero.jsx
+├── data/
+│ └── activeData.js # Product info (image, title, bgColor, etc.)
+├── App.jsx
+└── index.js
